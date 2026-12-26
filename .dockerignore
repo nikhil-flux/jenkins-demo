@@ -1,0 +1,6 @@
+.git
+node_modules
+test-results.xml
+.env
+jenkins
+*.md

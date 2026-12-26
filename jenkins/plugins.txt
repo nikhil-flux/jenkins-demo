@@ -1,0 +1,9 @@
+configuration-as-code
+workflow-aggregator
+workflow-multibranch
+git
+github-branch-source
+pipeline-stage-view
+junit
+credentials-binding
+timestamper

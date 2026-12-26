@@ -1,0 +1,18 @@
+services:
+  jenkins:
+    build: ./jenkins
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      JENKINS_ADMIN_PASSWORD: ${JENKINS_ADMIN_PASSWORD:?set it in .env}
+      DOCKERHUB_USER: ${DOCKERHUB_USER:?set it in .env}
+      DOCKERHUB_TOKEN: ${DOCKERHUB_TOKEN:?set it in .env}
+    group_add:
+      - "${DOCKER_GID:-0}"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+
+volumes:
+  jenkins_home:
