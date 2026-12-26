@@ -58,3 +58,7 @@ sh deploy.sh jenkins-demo:<older-tag>
 
 - Jenkins uses the host Docker socket, which gives it root-level control of the host. Use this for local learning only.
 - Deploys replace a single container, so there is a few seconds of downtime.
+
+## Pipeline run
+
+![Pipeline](pipeline.png)
